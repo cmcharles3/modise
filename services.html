@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Practice Areas | Modise Mabule Inc Attorneys</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <script src="js/main.js" defer></script>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='10' fill='%230B1528'/><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-weight='bold' font-size='28' fill='%23C5A059'>MM</text></svg>" />
+</head>
+<body>
+
+  <div class="top-bar">
+    <div class="container">
+      <span class="top-bar-item">&#9679; 81 Cnr Ampthill &amp; Tom Jones Street, Benoni, 1500</span>
+      <div class="top-bar-links">
+        <a href="tel:+27826612075">Tel: 082 661 2075</a>
+        <a href="mailto:modise@modisemabuleinc.co.za">Email: modise@modisemabuleinc.co.za</a>
+      </div>
+    </div>
+  </div>
+
+  <header>
+    <div class="container navbar">
+      <a href="index.html" class="brand">
+        <svg class="brand-logo-svg" viewBox="0 0 220 26" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M5 17C48 4 102 6 155 15C180 19 200 18 215 13" stroke="#828659" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M2 22C52 8 106 11 160 19C184 22 203 20 218 15" stroke="#0B1528" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+        <div class="brand-title">MODISE MABULE <span>inc</span></div>
+        <div class="brand-sub">Attorneys &bull; Labour &amp; Commercial Law Practitioners</div>
+      </a>
+
+      <button class="menu-toggle" aria-expanded="false" aria-label="Toggle Menu">&#9776;</button>
+
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="services.html" class="active">Practice Areas</a>
+        <a href="why-us.html">Our Approach</a>
+        <a href="contact.html" class="nav-cta">Book Consultation</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-header">
+    <div class="container">
+      <span class="eyebrow">Legal Capabilities</span>
+      <h1>Practice Areas</h1>
+      <p>Specialist counsel in Labour and Commercial Law, reinforced by comprehensive litigation and private client representation.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="filter-bar" role="tablist" aria-label="Filter practice areas">
+        <button class="filter-btn active" data-filter="all">All Practice Areas</button>
+        <button class="filter-btn" data-filter="labour">Labour &amp; Employment</button>
+        <button class="filter-btn" data-filter="commercial">Commercial &amp; Corporate</button>
+        <button class="filter-btn" data-filter="litigation">Litigation &amp; Private Client</button>
+      </div>
+
+      <div class="grid-2">
+        <div class="card service-card reveal" data-category="labour" id="labour">
+          <span class="card-badge">Primary Practice</span>
+          <h3>1. Labour &amp; Employment Law</h3>
+          <p>We advise employers, executives, and institutions on South African labour statutes and represent parties across workplace dispute forums.</p>
+          <ul class="bullet-list">
+            <li>Unfair dismissal and unfair labour practice disputes</li>
+            <li>CCMA and Bargaining Council conciliations &amp; arbitrations</li>
+            <li>Chairing and prosecuting internal disciplinary hearings</li>
+            <li>Section 189 retrenchments and organizational restructuring</li>
+            <li>Drafting employment contracts, restraints of trade, and HR policies</li>
+            <li>Public-sector employment and executive disputes</li>
+          </ul>
+        </div>
+
+        <div class="card service-card reveal" data-category="commercial" id="commercial">
+          <span class="card-badge">Primary Practice</span>
+          <h3>2. Commercial &amp; Corporate Law</h3>
+          <p>Contract structuring, risk mitigation, and regulatory compliance for businesses, corporations, and institutional entities.</p>
+          <ul class="bullet-list">
+            <li>Drafting, reviewing, and negotiating commercial agreements</li>
+            <li>Service Level Agreements (SLAs), MOUs, and shareholder agreements</li>
+            <li>Corporate governance and statutory compliance</li>
+            <li>Public procurement, tender compliance, and government contracts</li>
+            <li>Commercial breach-of-contract remedies and debt recovery</li>
+          </ul>
+        </div>
+
+        <div class="card service-card reveal" data-category="litigation" id="litigation">
+          <span class="card-badge">Courts &amp; ADR</span>
+          <h3>3. Civil Litigation &amp; Dispute Resolution</h3>
+          <p>Decisive advocacy in commercial and civil disputes across judicial forums and private arbitration.</p>
+          <ul class="bullet-list">
+            <li>High Court and Magistrates' Court motion and action proceedings</li>
+            <li>Urgent interdicts and interim relief applications</li>
+            <li>Mediation and alternative dispute resolution (ADR)</li>
+          </ul>
+        </div>
+
+        <div class="card service-card reveal" data-category="litigation">
+          <span class="card-badge">Public &amp; Regulatory</span>
+          <h3>4. Administrative &amp; Constitutional Law</h3>
+          <p>Safeguarding procedural fairness in public-sector and regulatory decision-making.</p>
+          <ul class="bullet-list">
+            <li>Judicial review of administrative action under PAJA</li>
+            <li>Representation before statutory tribunals and boards</li>
+            <li>Regulatory compliance advisory</li>
+          </ul>
+        </div>
+
+        <div class="card service-card reveal" data-category="litigation">
+          <span class="card-badge">Private Client</span>
+          <h3>5. Estates, Property &amp; Family Law</h3>
+          <p>Personal legal counsel handled with discretion, clarity, and care.</p>
+          <ul class="bullet-list">
+            <li>Wills, trusts, and deceased estate administration</li>
+            <li>Property transfers and conveyancing support</li>
+            <li>Family law and general legal advisory</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-banner">
+    <div class="container reveal">
+      <h2>Need Advice on a Specific Legal Matter?</h2>
+      <p>Schedule a consultation at our Benoni chambers to review your agreement or dispute.</p>
+      <a href="contact.html" class="btn btn-gold">Request a Consultation</a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-grid">
+      <div>
+        <h4>Modise Mabule Inc</h4>
+        <p>Attorneys &mdash; Labour &amp; Commercial Law Practitioners delivering authoritative legal representation since 2009.</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Practice Areas</a></li>
+          <li><a href="why-us.html">Our Approach</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Chambers Contact</h4>
+        <ul>
+          <li>81 Cnr Ampthill &amp; Tom Jones Street, Benoni, 1500</li>
+          <li>Mobile: <a href="tel:+27826612075">Tel: 082 661 2075</a></li>
+          <li>Email: <a href="mailto:modise@modisemabuleinc.co.za">modise@modisemabuleinc.co.za</a></li>
+          <li>Hours: Mon &ndash; Fri, 08:00 &ndash; 17:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      &copy; <span id="currentYear">2026</span> Modise Mabule Incorporated Attorneys. All Rights Reserved.
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us | Modise Mabule Inc Attorneys</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <script src="js/main.js" defer></script>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='10' fill='%230B1528'/><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-weight='bold' font-size='28' fill='%23C5A059'>MM</text></svg>" />
+</head>
+<body>
+
+  <div class="top-bar">
+    <div class="container">
+      <span class="top-bar-item">&#9679; 81 Cnr Ampthill &amp; Tom Jones Street, Benoni, 1500</span>
+      <div class="top-bar-links">
+        <a href="tel:+27826612075">Tel: 082 661 2075</a>
+        <a href="mailto:modise@modisemabuleinc.co.za">Email: modise@modisemabuleinc.co.za</a>
+      </div>
+    </div>
+  </div>
+
+  <header>
+    <div class="container navbar">
+      <a href="index.html" class="brand">
+        <svg class="brand-logo-svg" viewBox="0 0 220 26" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M5 17C48 4 102 6 155 15C180 19 200 18 215 13" stroke="#828659" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M2 22C52 8 106 11 160 19C184 22 203 20 218 15" stroke="#0B1528" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+        <div class="brand-title">MODISE MABULE <span>inc</span></div>
+        <div class="brand-sub">Attorneys &bull; Labour &amp; Commercial Law Practitioners</div>
+      </a>
+
+      <button class="menu-toggle" aria-expanded="false" aria-label="Toggle Menu">&#9776;</button>
+
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="services.html">Practice Areas</a>
+        <a href="why-us.html">Our Approach</a>
+        <a href="contact.html" class="nav-cta">Book Consultation</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-header">
+    <div class="container">
+      <span class="eyebrow">Get In Touch</span>
+      <h1>Contact Chambers</h1>
+      <p>Reach out to schedule a confidential consultation at our Benoni office or submit an online enquiry.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container grid-2">
+      <div class="card reveal">
+        <span class="card-badge">Direct Enquiry</span>
+        <h3>Request a Consultation</h3>
+        <p>Complete the form below and send your enquiry directly via email or WhatsApp.</p>
+
+        <form id="consultationForm" novalidate>
+          <div class="form-group">
+            <label for="name">Full Name *</label>
+            <input type="text" id="name" name="name" placeholder="Enter your full name" />
+            <div class="error-msg" id="nameError">Please enter your full name.</div>
+          </div>
+
+          <div class="form-group">
+            <label for="company">Company / Organisation (Optional)</label>
+            <input type="text" id="company" name="company" placeholder="Enter business or entity name" />
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Phone / Mobile Number *</label>
+            <input type="tel" id="phone" name="phone" placeholder="e.g. 082 000 0000" />
+            <div class="error-msg" id="phoneError">Please enter a valid contact number.</div>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address *</label>
+            <input type="email" id="email" name="email" placeholder="you@example.co.za" />
+            <div class="error-msg" id="emailError">Please enter a valid email address.</div>
+          </div>
+
+          <div class="form-group">
+            <label for="matter">Practice Area *</label>
+            <select id="matter" name="matter">
+              <option value="">-- Select Area of Law --</option>
+              <option value="Labour & Employment Law">Labour &amp; Employment Law</option>
+              <option value="Commercial & Corporate Law">Commercial &amp; Corporate Law</option>
+              <option value="Civil Litigation">Civil Litigation &amp; Dispute Resolution</option>
+              <option value="Administrative Law">Administrative Law</option>
+              <option value="Estates, Property & Family">Estates, Property &amp; Family Law</option>
+            </select>
+            <div class="error-msg" id="matterError">Please select a practice area.</div>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Brief Summary of Matter *</label>
+            <textarea id="message" name="message" rows="4" placeholder="Briefly describe how we can assist you..."></textarea>
+            <div class="error-msg" id="messageError">Please provide a brief summary of your matter.</div>
+          </div>
+
+          <div class="checkbox-row">
+            <input type="checkbox" id="popia" />
+            <label for="popia" style="font-weight: 400; color: var(--text-muted);">
+              I consent to Modise Mabule Inc processing my personal information in accordance with POPIA for the purpose of responding to this enquiry.
+            </label>
+          </div>
+          <div class="error-msg" id="popiaError" style="margin-top: -1rem; margin-bottom: 1rem;">
+            Please confirm POPIA consent before submitting.
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-navy">Send via Email</button>
+            <button type="button" id="whatsappSubmitBtn" class="btn btn-whatsapp">Send via WhatsApp</button>
+          </div>
+
+          <div id="formStatus" class="form-status" role="status"></div>
+        </form>
+      </div>
+
+      <div class="reveal">
+        <div class="card">
+          <span class="card-badge">Benoni Chambers</span>
+          <h3>Office Location &amp; Direct Details</h3>
+          <ul class="bullet-list" style="margin-bottom: 1.25rem;">
+            <li><strong>Director:</strong> Modise Mabule, LLB (Unin)</li>
+            <li><strong>Address:</strong> 81 Cnr Ampthill &amp; Tom Jones Street, Benoni, 1500</li>
+            <li><strong>Mobile:</strong> <a href="tel:+27826612075">Tel: 082 661 2075</a></li>
+            <li><strong>Email:</strong> <a href="mailto:modise@modisemabuleinc.co.za">modise@modisemabuleinc.co.za</a></li>
+            <li><strong>Website:</strong> www.modisemabuleinc.co.za</li>
+            <li><strong>Hours:</strong> Monday &ndash; Friday, 08:00 &ndash; 17:00</li>
+          </ul>
+
+          <iframe
+            class="map-frame"
+            title="Modise Mabule Inc Benoni Location"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=81+Ampthill+Avenue+%26+Tom+Jones+Street,+Benoni,+1500&output=embed">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-grid">
+      <div>
+        <h4>Modise Mabule Inc</h4>
+        <p>Attorneys &mdash; Labour &amp; Commercial Law Practitioners delivering authoritative legal representation since 2009.</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Practice Areas</a></li>
+          <li><a href="why-us.html">Our Approach</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Chambers Contact</h4>
+        <ul>
+          <li>81 Cnr Ampthill &amp; Tom Jones Street, Benoni, 1500</li>
+          <li>Mobile: <a href="tel:+27826612075">Tel: 082 661 2075</a></li>
+          <li>Email: <a href="mailto:modise@modisemabuleinc.co.za">modise@modisemabuleinc.co.za</a></li>
+          <li>Hours: Mon &ndash; Fri, 08:00 &ndash; 17:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      &copy; <span id="currentYear">2026</span> Modise Mabule Incorporated Attorneys. All Rights Reserved.
+    </div>
+  </footer>
+
+</body>
+</html>
